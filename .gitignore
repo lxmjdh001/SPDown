@@ -1,0 +1,13 @@
+/spdown
+/spdown.exe
+/SPDown
+*.test
+*.out
+.env*
+*.pem
+*.key
+*.mp4
+*.har
+.DS_Store
+.mcp_publisher*
+/mcp-registry-auth

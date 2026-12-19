@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.spdown/spdown",
+  "title": "SPDown",
+  "description": "Get video metadata, download authorized MP4s, transcribe Mandarin and extract Chinese subtitles.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lxmjdh001/SPDown",
+    "source": "github"
+  },
+  "websiteUrl": "https://spdown.com/developers/",
+  "icons": [
+    {
+      "src": "https://spdown.com/site/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spdown.com/api/mcp"
+    }
+  ]
+}
